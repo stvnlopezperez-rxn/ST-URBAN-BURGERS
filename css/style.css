@@ -1,0 +1,444 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ===========================
+   PALETA DE COLORES
+=========================== */
+
+:root{
+
+    --color-primary: #FFC107;
+
+    --color-background:#232323;
+
+    --color-secondary:#2E2E2E;
+
+    --color-white:#FFFFFF;
+
+    --color-gray:#BDBDBD;
+
+}
+
+/* ===========================
+   GENERAL
+=========================== */
+
+body{
+
+    background:var(--color-background);
+
+    color:var(--color-white);
+
+    font-family:'Montserrat',sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+section{
+
+    padding:100px 8%;
+
+}
+footer{
+
+    background:#0b0b0b;
+
+    padding:90px 8% 70px;
+
+    text-align:center;
+
+}
+
+.footer-logo{
+
+    width:110px;
+
+    margin-bottom:20px;
+
+}
+
+footer p{
+
+    color:#bbb;
+
+    margin:10px 0;
+
+}
+
+.footer-links{
+
+    margin:30px 0;
+
+}
+
+.footer-links a{
+
+    color:white;
+
+    margin:0 15px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#ffb000;
+
+}
+
+.copyright{
+
+    color:#666;
+
+    font-size:14px;
+
+}
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+.hero,
+.menu,
+footer{
+
+    animation:aparecer .8s ease;
+
+}
+/*=====================================
+BOTÓN FLOTANTE ST URBAN BURGERS
+======================================*/
+
+.floating-order{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    background:#F4B400;
+
+    color:#111;
+
+    padding:12px 18px;
+
+    border-radius:60px;
+
+    font-weight:700;
+
+    font-size:15px;
+
+    letter-spacing:.5px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    transition:.35s ease;
+
+    z-index:9999;
+
+}
+
+.floating-order:hover{
+
+    transform:translateY(-5px) scale(1.03);
+
+    box-shadow:0 20px 40px rgba(244,180,0,.35);
+
+}
+
+.floating-order .icon{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    background:#111;
+
+    color:#F4B400;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-shrink:0;
+
+}
+
+.floating-order .text{
+
+    white-space:nowrap;
+
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.04);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+.floating-order{
+
+    animation:pulse 2.8s infinite;
+
+}
+/*==========================
+FOOTER
+==========================*/
+
+footer{
+
+    background:#0A0A0A;
+
+    padding:60px 8%;
+
+    text-align:center;
+
+    border-top:1px solid rgba(244,180,0,.15);
+
+}
+
+.footer-logo{
+
+    width:90px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+}
+
+footer h3{
+
+    font-family:'Bebas Neue',sans-serif;
+
+    font-size:2rem;
+
+    color:var(--color-primary);
+
+    margin-bottom:10px;
+
+}
+
+footer p{
+
+    color:#CFCFCF;
+
+    margin-bottom:30px;
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-bottom:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.footer-social a{
+
+    color:white;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.footer-social a:hover{
+
+    color:var(--color-primary);
+
+}
+
+footer small{
+
+    color:#888;
+
+}
+footer h4{
+
+    margin-bottom:20px;
+
+    color:var(--color-primary);
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+}
+/*==========================
+FOOTER
+==========================*/
+
+footer{
+
+    background:#0A0A0A;
+
+    padding:70px 8%;
+
+    text-align:center;
+
+    border-top:1px solid rgba(244,180,0,.15);
+
+}
+
+.footer-logo{
+
+    width:150px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+}
+
+footer h3{
+
+    font-family:'Bebas Neue',sans-serif;
+
+    font-size:2.4rem;
+
+    color:var(--color-primary);
+
+    letter-spacing:2px;
+
+    margin-bottom:10px;
+
+}
+
+footer p{
+
+    color:#D5D5D5;
+
+    margin-bottom:40px;
+
+    font-size:1rem;
+
+}
+
+footer h4{
+
+    color:var(--color-primary);
+
+    margin-bottom:20px;
+
+    letter-spacing:1px;
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:35px;
+
+}
+
+.footer-social a{
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.footer-social a:hover{
+
+    color:var(--color-primary);
+
+}
+
+footer small{
+
+    color:#888;
+
+    font-size:.9rem;
+
+}
